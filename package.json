@@ -1,7 +1,7 @@
 {
   "name": "google-login-clone",
-  "version": "1.0.0",
-  "description": "Google Login 100% Mirip - Single File",
+  "version": "2.0.0",
+  "description": "Google Login 100% Mirip - Anti Error Codespace",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
